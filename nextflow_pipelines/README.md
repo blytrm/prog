@@ -1,6 +1,6 @@
 # NEXTFLOW PIPELINES
 
-`Automated workflows for reproducible sciece`-
+`Automated workflows for reproducible science`
 
 ---
 
