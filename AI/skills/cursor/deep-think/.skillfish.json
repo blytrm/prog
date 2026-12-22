@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "deep-think",
+  "owner": "dmedina-dev",
+  "repo": "dev-forge",
+  "path": "plugins/forge-deepthink/skills/deep-think",
+  "branch": "main",
+  "sha": "857adcbd7f52bd1128cd4e53f761f5f77262c1ac",
+  "source": "manual"
+}
